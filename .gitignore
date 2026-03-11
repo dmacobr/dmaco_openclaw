@@ -1,0 +1,12 @@
+.DS_Store
+.env
+.env.*
+**/*.key
+**/*.pem
+**/secrets*
+*.log
+logs/
+tmp/
+cache/
+backups/
+*.tar.gz
